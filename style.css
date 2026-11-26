@@ -98,3 +98,30 @@ nav a {
     color: darkgreen !important;
     font-size: 18px;
 }
+#contact {
+    background-color: #f5f5dc;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+#contact h2 {
+    color: darkgreen;
+    margin-bottom: 20px;
+}
+
+#contact p {
+    color: #444;
+    margin: 10px 0;
+}
+
+#contact h3 {
+    color: darkgreen;
+    margin-top: 25px;
+}
+
+footer {
+    background-color: darkgreen;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
